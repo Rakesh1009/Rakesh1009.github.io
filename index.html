@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R. Rakesh Kumar</title>
+<meta name="claude:search" content="Personal portfolio website of an AI engineer. Visitors read a short introduction, work history, skills, education, awards and two projects, and find contact links. Plain black-on-white single page with a dark version, also called a personal site or online resume.">
+<meta name="description" content="R. Rakesh Kumar is an AI engineer working on machine learning platforms, computer vision and edge AI.">
+<meta property="og:title" content="R. Rakesh Kumar">
+<meta property="og:description" content="AI engineer working on machine learning platforms, computer vision and edge AI.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="name" href="#home">R. Rakesh Kumar</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <h1>I'm Rakesh, an AI engineer.</h1>
+    <p class="lead">I build machine learning systems and take them all the way to production: the data, the model, the infrastructure and the product around it. Right now I'm the founding AI engineer at Sellwizr.</p>
+    <p class="links">
+      <a href="mailto:rakeshkumarr1009@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/r-rakesh-kumar">LinkedIn</a>
+      <a href="https://github.com/Rakesh1009">GitHub</a>
+    </p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="body">
+      <p>I studied Computer Science and Engineering at IIT Bombay, graduating with honors in 2024. Since then I've worked on cameras that recognise people across views, video compression for small edge devices, and machine learning platforms for sales teams.</p>
+      <p>I'm most at home where low-level systems work meets machine learning, such as C++ video pipelines, models running on NVIDIA Jetson boards, and services that have to answer in milliseconds.</p>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Work</h2>
+    <div class="body">
+      <article>
+        <h3>Founding AI Engineer, Sellwizr</h3>
+        <p class="meta">March 2026 to present</p>
+        <p>The only AI engineer on a team of four, responsible for AI architecture and delivery.</p>
+        <ul>
+          <li>Built a reusable machine learning platform on top of CRM data that supports several prediction use cases.</li>
+          <li>Automated model deployment, cutting release cycles from days to under 30 minutes.</li>
+          <li>Built LLM agents that qualify leads, write follow-ups and act on model predictions.</li>
+          <li>Run prediction APIs at over 1,000 requests a minute, with p99 latency under 200 ms.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>AI Engineer, Core Compression, Blue</h3>
+        <p class="meta">July 2025 to March 2026</p>
+        <p>Video compression and real-time analytics for edge devices.</p>
+        <ul>
+          <li>Designed motion-adaptive compression that cut video stream bandwidth by 90% while keeping quality above 32 dB PSNR.</li>
+          <li>Reached up to 3× inference throughput across x86, ARM and NVIDIA Jetson using TensorRT quantization.</li>
+          <li>Handled four or more live camera feeds at under 150 ms end to end, with automatic health and safety alerts.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Software Engineer I, Avathon (formerly SparkCognition)</h3>
+        <p class="meta">July 2024 to June 2025</p>
+        <p>Production computer vision.</p>
+        <ul>
+          <li>Built a system that re-identifies people across multiple cameras, with 96% verification accuracy at 30+ FPS.</li>
+          <li>Wrote a reusable C++ SDK for vision workloads on NVIDIA Jetson and x86.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="body">
+      <div><dt>Languages</dt><dd>C++, C, Python</dd></div>
+      <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Transformers, LLMs, VLMs, TensorRT</dd></div>
+      <div><dt>Computer vision</dt><dd>YOLOv8, OpenCV, NVIDIA DeepStream, object detection, re-identification</dd></div>
+      <div><dt>Systems</dt><dd>GStreamer, RTSP, edge computing, Linux, real-time video</dd></div>
+      <div><dt>Infrastructure</dt><dd>Docker, CI/CD, AWS, Terraform, FastAPI, Nginx</dd></div>
+    </dl>
+  </section>
+
+  <section id="education">
+    <h2>Education and awards</h2>
+    <div class="body">
+      <article>
+        <h3>Indian Institute of Technology Bombay</h3>
+        <p class="meta">2020 to 2024</p>
+        <p>B.Tech with Honors in Computer Science and Engineering</p>
+      </article>
+      <ul>
+        <li>JEE Advanced 2020: All India Rank 25 (category rank)</li>
+        <li>JEE Mains 2020: All India Rank 96 (category rank)</li>
+        <li>KVPY Fellow 2020: All India Rank 27</li>
+        <li>NTSE Fellow, 2018</li>
+        <li>NVIDIA Jetson AI Specialist, 2024</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="body">
+      <article>
+        <h3><a href="https://github.com/Rakesh1009/Speed-Detection-using-NVDS-and-YOLOv8">Vehicle speed detection</a></h3>
+        <p>Estimates vehicle speed from live video using camera geometry and a YOLOv8 detector. C++, NVIDIA DeepStream, Docker.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/Rakesh1009/RL-Text2SQL">RL-Text2SQL</a></h3>
+        <p>Fine-tunes language models to turn plain questions into SQL, using reinforcement learning that scores each query by running it.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="body">
+      <p>Email is the best way to reach me.</p>
+      <p class="mail"><a href="mailto:rakeshkumarr1009@gmail.com">rakeshkumarr1009@gmail.com</a></p>
+      <p class="links"><a href="https://linkedin.com/in/r-rakesh-kumar">LinkedIn</a> <a href="https://github.com/Rakesh1009">GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 R. Rakesh Kumar</footer>
+</body>
+</html>
