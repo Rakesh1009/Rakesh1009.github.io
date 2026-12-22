@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R. Rakesh Kumar</title>
+<meta name="claude:search" content="Personal portfolio website of an AI engineer, drawn as a colourful Indian highway. Visitors scroll to drive a painted truck, get a joke speeding ticket if they scroll too fast, drag control room windows, and play with a video compression slider and an optional webcam motion detector. Also has work history, skills, projects and contact links.">
+<meta name="description" content="R. Rakesh Kumar is an AI engineer working on machine learning platforms, computer vision and edge AI. Scroll carefully, there is a speed camera.">
+<meta property="og:title" content="R. Rakesh Kumar">
+<meta property="og:description" content="AI engineer. Scroll carefully, there is a speed camera.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Overpass:wght@400;600;800&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- The truck is drawn once here and reused -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="flower">
+      <g fill="#fff"><circle cy="-9" r="6"/><circle cx="8.5" cy="-3" r="6"/><circle cx="5.5" cy="7" r="6"/><circle cx="-5.5" cy="7" r="6"/><circle cx="-8.5" cy="-3" r="6"/></g>
+      <circle r="5" fill="#ffc21a"/>
+    </g>
+    <g id="wheel"><circle r="21" fill="#17141c"/><circle r="12" fill="#d9d4cc"/><path d="M0-11V11M-11 0H11M-8-8 8 8M8-8-8 8" stroke="#8a8078" stroke-width="2.5"/><circle r="4.5" fill="#d3122f"/></g>
+    <symbol id="truck" viewBox="0 0 330 190">
+      <path d="M8 150H312V163H8Z" fill="#2a2530"/>
+      <!-- cargo box -->
+      <path d="M10 34H206V150H10Z" fill="#f2681c"/>
+      <path d="M10 118H206V150H10Z" fill="#c94c0c"/>
+      <path d="M10 34H206V46H10Z" fill="#d3122f"/>
+      <path d="M10 40l7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6" fill="none" stroke="#ffc21a" stroke-width="3"/>
+      <rect x="20" y="56" width="52" height="54" rx="4" fill="#0f8e9c"/><rect x="82" y="56" width="52" height="54" rx="4" fill="#ffc21a"/><rect x="144" y="56" width="52" height="54" rx="4" fill="#0f8e9c"/>
+      <use href="#flower" x="46" y="83"/><use href="#flower" x="170" y="83"/>
+      <!-- painted eye -->
+      <path d="M88 83Q108 62 128 83 108 104 88 83Z" fill="#fff"/><circle cx="108" cy="83" r="9.5" fill="#d3122f"/><circle cx="108" cy="83" r="4.5" fill="#17141c"/>
+      <text x="108" y="140" text-anchor="middle" font-family="Bungee, Impact, sans-serif" font-size="17" fill="#fff">HORN OK PLEASE</text>
+      <!-- cab -->
+      <path d="M212 48H272Q286 50 292 74L298 100Q312 102 312 116V150H212Z" fill="#d3122f"/>
+      <path d="M212 118H312V150H212Z" fill="#a50c24"/>
+      <path d="M258 60H270Q278 62 282 78L286 98H258Z" fill="#bfeaf0"/><path d="M220 60H250V98H220Z" fill="#bfeaf0"/>
+      <path d="M220 60H234L222 98H220ZM258 60H264L259 84H258Z" fill="#fff" opacity=".6"/>
+      <circle cx="235" cy="130" r="9" fill="#ffc21a"/><circle cx="235" cy="130" r="4" fill="#0f8e9c"/>
+      <!-- crown over the cab -->
+      <path d="M206 48V26Q218 10 232 24 246 2 260 24 274 12 284 30L280 50Z" fill="#ffc21a"/>
+      <path d="M212 44V32Q220 22 231 34 245 16 259 34 270 24 277 34L275 44Z" fill="#0f8e9c"/>
+      <circle cx="245" cy="35" r="5" fill="#fff"/>
+      <rect x="302" y="118" width="12" height="14" rx="3" fill="#fff3b8"/><rect x="300" y="142" width="22" height="12" rx="3" fill="#ffc21a"/>
+      <g transform="translate(50 165)"><use href="#wheel" class="spin"/></g><g transform="translate(100 165)"><use href="#wheel" class="spin"/></g><g transform="translate(264 165)"><use href="#wheel" class="spin"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a class="name" href="#home">Rakesh</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#lab">Lab</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home" data-place="the start line">
+    <div class="intro">
+      <h1>R. Rakesh Kumar</h1>
+      <p class="lead">AI engineer. I build machine learning systems and take them all the way to production. Right now I'm the founding AI engineer at Sellwizr.</p>
+      <p class="hint">Scroll to drive. The limit is 80, and the camera works.</p>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg class="land" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
+        <circle cx="905" cy="120" r="92" fill="#ffc21a"/>
+        <path d="M0 210Q150 95 330 175T680 150 980 190 1200 130V300H0Z" fill="#0d7f8c"/>
+        <path d="M0 250Q190 165 420 228T850 215 1200 225V300H0Z" fill="#075a66"/>
+        <g fill="#04414b"><path d="M96 268V205h7v63Z"/><path d="M99 208Q72 190 60 212 80 204 99 210 82 176 66 186 88 188 100 208 104 172 122 178 106 188 101 208 122 184 140 202 118 200 101 210Z"/><path d="M1090 272V196h8v76Z"/><path d="M1094 200Q1062 178 1048 204 1072 196 1094 203 1074 162 1054 174 1080 178 1095 200 1100 158 1122 164 1102 178 1096 200 1122 174 1142 196 1116 192 1096 203Z"/></g>
+      </svg>
+      <svg class="cam" id="cam" viewBox="0 0 90 260">
+        <path d="M40 70H50V260H40Z" fill="#f4f2ee"/><path d="M40 100H50V120H40ZM40 140H50V160H40ZM40 180H50V200H40ZM40 220H50V240H40Z" fill="#d3122f"/>
+        <rect x="8" y="14" width="74" height="58" rx="6" fill="#ffc21a"/><rect x="8" y="58" width="74" height="14" rx="6" fill="#d99b00"/>
+        <circle cx="33" cy="38" r="15" fill="#17141c"/><circle cx="33" cy="38" r="8" fill="#0f8e9c"/><circle cx="29" cy="34" r="3" fill="#fff"/><rect class="lamp" x="56" y="26" width="18" height="24" rx="3" fill="#fff"/>
+      </svg>
+      <div class="big locked" id="big" data-l="truck, 0 km/h"><svg viewBox="0 0 330 190"><use href="#truck"/></svg></div>
+    </div>
+  </section>
+
+  <section class="work" id="work" data-place="Work">
+    <div class="wrap">
+      <h2>Work</h2>
+      <p class="say">I studied computer science at IIT Bombay. Since then I've worked on cameras that recognise people, video compression for small devices, and prediction systems for sales teams.</p>
+
+      <article class="stop">
+        <p class="stone"><b>Mar 2026</b><span>to now</span></p>
+        <div class="sign" data-lock="job">
+          <h3>Sellwizr</h3><p class="role">Founding AI Engineer, the only one on a team of four</p>
+          <ul>
+            <li>Built a machine learning platform on CRM data that serves several prediction use cases.</li>
+            <li>Cut model releases from days to under 30 minutes.</li>
+            <li>Built LLM agents that qualify leads, write follow-ups and act on predictions.</li>
+            <li>Run prediction APIs at over 1,000 requests a minute, p99 under 200 ms.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="stop">
+        <p class="stone"><b>Jul 2025</b><span>to Mar 2026</span></p>
+        <div class="sign blue" data-lock="job">
+          <h3>Blue</h3><p class="role">AI Engineer, Core Compression</p>
+          <ul>
+            <li>Cut video stream bandwidth by 90% with motion-adaptive compression, keeping quality above 32 dB PSNR. <a href="#lab">Try a toy version</a></li>
+            <li>Reached up to 3× inference throughput on x86, ARM and NVIDIA Jetson.</li>
+            <li>Handled four or more live feeds at under 150 ms end to end, with automatic safety alerts.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="stop">
+        <p class="stone"><b>Jul 2024</b><span>to Jun 2025</span></p>
+        <div class="sign" data-lock="job">
+          <h3>Avathon</h3><p class="role">Software Engineer I. The company was formerly SparkCognition.</p>
+          <ul>
+            <li>Built a system that recognises the same person across cameras, with 96% verification accuracy at 30+ FPS.</li>
+            <li>Wrote a reusable C++ SDK for vision workloads on NVIDIA Jetson and x86.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="lab" id="lab" data-place="the Lab">
+    <div class="wrap">
+      <div class="labhead"><h2>Control room</h2><button id="tidy" type="button">Tidy up</button></div>
+      <p class="say">Drag the windows around by their title bars.</p>
+      <div class="desk" id="desk">
+        <div class="win w-bit">
+          <h3 class="bar" tabindex="0">Crush the bitrate</h3>
+          <div class="in">
+            <canvas id="cv" width="320" height="192" role="img" aria-label="Animated road scene showing the effect of video compression"></canvas>
+            <label for="q">Quality <output id="qo" for="q">40</output></label>
+            <input type="range" id="q" min="0" max="100" value="40">
+            <label class="chk"><input type="checkbox" id="ad" checked> Only spend data on what moves</label>
+            <p><strong id="sent">0%</strong> of the raw video sent. Yellow squares are the blocks that changed.</p>
+            <p class="small">A toy version of the idea behind my work at Blue. Take quality to zero at your own risk.</p>
+          </div>
+        </div>
+        <div class="win w-cam">
+          <h3 class="bar" tabindex="0">Camera 2: you</h3>
+          <div class="in">
+            <div class="feed"><video id="vid" playsinline muted hidden></video><canvas id="ov" width="320" height="240" hidden></canvas><p id="camsg">Turn this on and wave. It will find the movement and clock your hand.</p></div>
+            <button id="cambtn" type="button">Turn on camera</button>
+            <p class="small">The video stays in your browser and isn't recorded. Speeds assume the picture is one metre wide.</p>
+          </div>
+        </div>
+        <div class="win w-skill">
+          <h3 class="bar" tabindex="0">Toolbox</h3>
+          <dl class="in">
+            <div><dt>Languages</dt><dd>C++, C, Python</dd></div>
+            <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Transformers, LLMs, VLMs, TensorRT</dd></div>
+            <div><dt>Vision</dt><dd>YOLOv8, OpenCV, NVIDIA DeepStream, detection, re-identification</dd></div>
+            <div><dt>Systems</dt><dd>GStreamer, RTSP, edge computing, Linux</dd></div>
+            <div><dt>Infrastructure</dt><dd>Docker, CI/CD, AWS, Terraform, FastAPI, Nginx</dd></div>
+          </dl>
+        </div>
+        <div class="win w-award">
+          <h3 class="bar" tabindex="0">Trophy shelf</h3>
+          <div class="in">
+            <p><strong>IIT Bombay, 2020 to 2024</strong><br>B.Tech with Honors in Computer Science and Engineering</p>
+            <dl>
+              <div><dt>25</dt><dd>JEE Advanced 2020, All India category rank</dd></div>
+              <div><dt>96</dt><dd>JEE Mains 2020, All India category rank</dd></div>
+              <div><dt>27</dt><dd>KVPY 2020, All India Rank</dd></div>
+            </dl>
+            <p>Also an NTSE Fellow (2018) and certified NVIDIA Jetson AI Specialist (2024).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects" data-place="Projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="boards">
+        <article class="board a" data-lock="project">
+          <h3><a href="https://github.com/Rakesh1009/Speed-Detection-using-NVDS-and-YOLOv8">Vehicle speed detection</a></h3>
+          <p>The real speed trap. It estimates how fast vehicles are going from live video, using camera geometry and a YOLOv8 detector.</p>
+          <p class="with">C++, NVIDIA DeepStream, GStreamer, Docker</p>
+        </article>
+        <article class="board b" data-lock="project">
+          <h3><a href="https://github.com/Rakesh1009/RL-Text2SQL">RL-Text2SQL</a></h3>
+          <p>Teaches language models to turn plain questions into SQL. Each query is run, and the result decides the reward.</p>
+          <p class="with">Python, GRPO, LoRA</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" data-place="Contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="rear">
+        <div class="trim"></div>
+        <p class="horn">Horn OK Please</p>
+        <a class="plate" href="mailto:rakeshkumarr1009@gmail.com">rakeshkumarr1009<wbr>@gmail.com</a>
+        <div class="lights"><i></i><a href="https://linkedin.com/in/r-rakesh-kumar">LinkedIn</a><a href="https://github.com/Rakesh1009">GitHub</a><i></i></div>
+        <div class="trim"></div>
+      </div>
+      <p class="end">© 2026 R. Rakesh Kumar. Drive safe.</p>
+    </div>
+  </section>
+</main>
+
+<div class="road">
+  <div class="mini" id="mini" aria-hidden="true"><svg viewBox="0 0 330 190"><use href="#truck"/></svg></div>
+  <div class="dash">
+    <button id="horn" type="button">Horn</button>
+    <p class="limit" id="speed" title="Your scrolling speed. The limit is 80."><b id="kmh">0</b><span>km/h</span></p>
+  </div>
+</div>
+
+<aside class="ticket" id="ticket" role="status" hidden></aside>
+<button class="fix" id="fix" type="button" hidden>Restore the bitrate</button>
+<div class="flash" id="flash" aria-hidden="true"></div>
+<script src="script.js"></script>
+</body>
+</html>
